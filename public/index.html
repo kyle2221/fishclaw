@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FISHCLAW</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='40' fill='none' stroke='%2338bdf8' stroke-width='8'/><circle cx='50' cy='50' r='16' fill='%2338bdf8'/></svg>" />
+</head>
+<body>
+  <div id="boot-overlay">
+    <pre id="boot-text"></pre>
+  </div>
+
+  <div class="frame">
+    <header class="topbar">
+      <div class="wordmark">
+        <span class="glyph"></span>
+        <h1>FISHCLAW</h1>
+      </div>
+      <div class="status-pills">
+        <span class="pill" id="pill-model">MODEL —</span>
+        <span class="pill" id="pill-state">BOOTING</span>
+        <span class="pill" id="pill-clock">--:--:--</span>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="reactor-panel">
+        <div class="reactor" id="reactor" aria-hidden="true">
+          <div class="ring ring-outer"></div>
+          <div class="ring ring-ticks"></div>
+          <div class="ring ring-mid"></div>
+          <div class="ring ring-inner"></div>
+          <div class="core"></div>
+        </div>
+        <div class="reactor-label" id="reactor-label">IDLE</div>
+        <div class="syslog">
+          <div class="syslog-title">// SYSTEMS</div>
+          <ul id="syslog-list"></ul>
+        </div>
+      </aside>
+
+      <section class="chat-panel">
+        <div class="chat-log" id="chat-log" aria-live="polite"></div>
+        <form class="input-bar" id="input-form" autocomplete="off">
+          <button type="button" id="mic-btn" class="icon-btn" title="Voice input" aria-label="Voice input">
+            <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2Z"/></svg>
+          </button>
+          <input id="chat-input" type="text" placeholder="Speak or type a command…" spellcheck="false" />
+          <button type="button" id="tts-btn" class="icon-btn" title="Voice replies on/off" aria-label="Toggle spoken replies">
+            <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M3 9v6h4l5 5V4L7 9H3Zm13.5 3a4.5 4.5 0 0 0-2.5-4.03v8.05A4.47 4.47 0 0 0 16.5 12ZM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06a9 9 0 0 0 0-17.54Z"/></svg>
+          </button>
+          <button type="submit" id="send-btn" class="send-btn">ENGAGE</button>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

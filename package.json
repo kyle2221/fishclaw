@@ -1,0 +1,19 @@
+{
+  "name": "fishclaw",
+  "version": "1.0.0",
+  "description": "Fishclaw — a J.A.R.V.I.S.-style AI assistant with a blue holographic HUD, powered by Claude",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.110.0",
+    "express": "^5.2.1"
+  }
+}
